@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T10:30:00+09:00",
+  "current": {
+    "id": "2026-12-19_001",
+    "title": "サンプル雪だるま",
+    "glbUrl": "content/2026-12-19_001/model.glb",
+    "sha256": "35c417e7752078ae17cde358c7bdc96a8c2bb416bca72598804e8f89780a58a7",
+    "sizeBytes": 65416,
+    "scale": 1.0,
+    "rotationY": 0,
+    "offsetY": 0,
+    "animation": {
+      "type": "rotateBob",
+      "speed": 14,
+      "amplitude": 0.003
+    }
+  },
+  "history": []
+}
