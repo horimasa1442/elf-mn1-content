@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:47:02+09:00",
+  "updatedAt": "2026-12-20T21:56:00+09:00",
   "current": {
     "id": "2026-12-20_002",
     "title": "冬至のフーコーの振り子",
     "glbUrl": "content/2026-12-20_002/model.glb",
-    "sha256": "bafe78150e732b8af2d50d6d34eecff8006d714e147c03bf6e3f299ef937dd15",
-    "sizeBytes": 61756,
+    "sha256": "607543c2bc1b5f41fa2f6879270106485f70421d92278ae56c3c95ebc1962d1f",
+    "sizeBytes": 61776,
     "scale": 1.0,
     "rotationY": 0.0,
     "offsetY": 0.0,
