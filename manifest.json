@@ -1,21 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T10:30:00+09:00",
+  "updatedAt": "2026-12-20T21:47:02+09:00",
   "current": {
-    "id": "2026-12-19_001",
-    "title": "サンプル雪だるま",
-    "glbUrl": "content/2026-12-19_001/model.glb",
-    "sha256": "35c417e7752078ae17cde358c7bdc96a8c2bb416bca72598804e8f89780a58a7",
-    "sizeBytes": 65416,
+    "id": "2026-12-20_002",
+    "title": "冬至のフーコーの振り子",
+    "glbUrl": "content/2026-12-20_002/model.glb",
+    "sha256": "bafe78150e732b8af2d50d6d34eecff8006d714e147c03bf6e3f299ef937dd15",
+    "sizeBytes": 61756,
     "scale": 1.0,
-    "rotationY": 0,
-    "offsetY": 0,
-    "offsetZ": 0.05,
+    "rotationY": 0.0,
+    "offsetY": 0.0,
+    "offsetZ": 0.044,
     "animation": {
-      "type": "rotateBob",
-      "speed": 14,
-      "amplitude": 0.003
+      "type": "rotate",
+      "speed": 8.0,
+      "amplitude": 0.0
     }
   },
-  "history": []
+  "history": [
+    {
+      "id": "2026-12-19_001",
+      "title": "サンプル雪だるま",
+      "glbUrl": "content/2026-12-19_001/model.glb",
+      "sha256": "35c417e7752078ae17cde358c7bdc96a8c2bb416bca72598804e8f89780a58a7",
+      "sizeBytes": 65416,
+      "scale": 1.0,
+      "rotationY": 0,
+      "offsetY": 0,
+      "offsetZ": 0.05,
+      "animation": {
+        "type": "rotateBob",
+        "speed": 14,
+        "amplitude": 0.003
+      }
+    }
+  ]
 }
