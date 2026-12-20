@@ -41,6 +41,7 @@ python3 tools/publish.py --glb path/to/model.glb --title "今日のモデル" --
 ## 構成
 
 ```
+.nojekyll                     Jekyllビルドを迂回してそのまま配信する (消さない)
 manifest.json                 現在のコンテンツと履歴
 content/{id}/model.glb        GLB本体 (不変。差し替えは新しいIDで)
 content/{id}/preview.png      プレビュー画像 (任意)
