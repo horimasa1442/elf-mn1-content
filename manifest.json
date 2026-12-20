@@ -10,7 +10,7 @@
     "scale": 1.0,
     "rotationY": 0,
     "offsetY": 0,
-    "offsetZ": -0.3,
+    "offsetZ": 0.3,
     "animation": {
       "type": "rotateBob",
       "speed": 14,
