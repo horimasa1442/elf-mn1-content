@@ -54,6 +54,8 @@ def main() -> int:
     parser.add_argument("--amplitude", type=float, default=0.004)
     parser.add_argument("--scale", type=float, default=1.0)
     parser.add_argument("--rotation-y", type=float, default=0.0)
+    parser.add_argument("--offset-z", type=float, default=0.0,
+                        help="奥行きオフセット (メートル)。マイナスで奥へ、プラスで手前へ")
     parser.add_argument("--push", action="store_true", help="git commit/push まで実行する")
     args = parser.parse_args()
 
@@ -65,7 +67,10 @@ def main() -> int:
     dest_dir = os.path.join(REPO_ROOT, "content", content_id)
     os.makedirs(dest_dir, exist_ok=True)
     dest_glb = os.path.join(dest_dir, "model.glb")
-    shutil.copyfile(args.glb, dest_glb)
+    # 既に配置済みのGLBを同じIDで公開し直す場合はコピーを省く
+    # (SameFileError で止まらないようにする)。
+    if os.path.abspath(args.glb) != os.path.abspath(dest_glb):
+        shutil.copyfile(args.glb, dest_glb)
 
     data = open(dest_glb, "rb").read()
     sha256 = hashlib.sha256(data).hexdigest()
@@ -79,6 +84,7 @@ def main() -> int:
         "scale": args.scale,
         "rotationY": args.rotation_y,
         "offsetY": 0,
+        "offsetZ": args.offset_z,
         "animation": {
             "type": args.animation,
             "speed": args.speed,
