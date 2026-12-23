@@ -1,23 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:05:00+09:00",
+  "updatedAt": "2026-12-23T10:07:30+09:00",
   "current": {
-    "id": "2026-12-20_004",
-    "title": "冬至のフーコーの振り子",
-    "glbUrl": "content/2026-12-20_004/model.glb",
-    "sha256": "607543c2bc1b5f41fa2f6879270106485f70421d92278ae56c3c95ebc1962d1f",
-    "sizeBytes": 61776,
+    "id": "2026-12-23_001",
+    "title": "星型テンセグリティツリー",
+    "glbUrl": "content/2026-12-23_001/model.glb",
+    "sha256": "6c4a62a4e4d22e9795ad8f993791b897366ed0b8d1a31209ff61c007eea00715",
+    "sizeBytes": 174464,
     "scale": 1.0,
     "rotationY": 0.0,
-    "offsetY": 0.038,
+    "offsetY": 0.052,
     "offsetZ": 0.044,
     "animation": {
       "type": "rotate",
-      "speed": 8.0,
+      "speed": 6.0,
       "amplitude": 0.0
     }
   },
   "history": [
+    {
+      "id": "2026-12-20_004",
+      "title": "冬至のフーコーの振り子",
+      "glbUrl": "content/2026-12-20_004/model.glb",
+      "sha256": "607543c2bc1b5f41fa2f6879270106485f70421d92278ae56c3c95ebc1962d1f",
+      "sizeBytes": 61776,
+      "scale": 1.0,
+      "rotationY": 0.0,
+      "offsetY": 0.038,
+      "offsetZ": 0.044,
+      "animation": {
+        "type": "rotate",
+        "speed": 8.0,
+        "amplitude": 0.0
+      }
+    },
     {
       "id": "2026-12-20_003",
       "title": "冬至のフーコーの振り子",
