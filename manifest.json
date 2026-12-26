@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T10:07:30+09:00",
+  "updatedAt": "2026-12-26T09:22:49+09:00",
   "current": {
-    "id": "2026-12-23_001",
-    "title": "星型テンセグリティツリー",
-    "glbUrl": "content/2026-12-23_001/model.glb",
-    "sha256": "6c4a62a4e4d22e9795ad8f993791b897366ed0b8d1a31209ff61c007eea00715",
-    "sizeBytes": 174464,
+    "id": "2026-12-26_001",
+    "title": "冬の夜の天球儀",
+    "glbUrl": "content/2026-12-26_001/model.glb",
+    "sha256": "6c114965bcd7f2c0962a65eaea72e40b0d8e5a47af4abf954a5d211f0e66ecb7",
+    "sizeBytes": 340340,
     "scale": 1.0,
     "rotationY": 0.0,
-    "offsetY": 0.052,
+    "offsetY": 0.051,
     "offsetZ": 0.044,
     "animation": {
       "type": "rotate",
@@ -18,6 +18,22 @@
     }
   },
   "history": [
+    {
+      "id": "2026-12-23_001",
+      "title": "星型テンセグリティツリー",
+      "glbUrl": "content/2026-12-23_001/model.glb",
+      "sha256": "6c4a62a4e4d22e9795ad8f993791b897366ed0b8d1a31209ff61c007eea00715",
+      "sizeBytes": 174464,
+      "scale": 1.0,
+      "rotationY": 0.0,
+      "offsetY": 0.052,
+      "offsetZ": 0.044,
+      "animation": {
+        "type": "rotate",
+        "speed": 6.0,
+        "amplitude": 0.0
+      }
+    },
     {
       "id": "2026-12-20_004",
       "title": "冬至のフーコーの振り子",
