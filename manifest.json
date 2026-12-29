@@ -1,23 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T09:22:49+09:00",
+  "updatedAt": "2026-12-29T10:41:13+09:00",
   "current": {
-    "id": "2026-12-26_001",
-    "title": "冬の夜の天球儀",
-    "glbUrl": "content/2026-12-26_001/model.glb",
-    "sha256": "6c114965bcd7f2c0962a65eaea72e40b0d8e5a47af4abf954a5d211f0e66ecb7",
-    "sizeBytes": 340340,
+    "id": "2026-12-29_001",
+    "title": "新春の独楽",
+    "glbUrl": "content/2026-12-29_001/model.glb",
+    "sha256": "d7022949c91f48d1bb41a920e3cebbc702e2090219b89d11747746ada771ba6b",
+    "sizeBytes": 422524,
     "scale": 1.0,
     "rotationY": 0.0,
-    "offsetY": 0.051,
+    "offsetY": 0.055,
     "offsetZ": 0.044,
     "animation": {
       "type": "rotate",
-      "speed": 6.0,
+      "speed": 18.0,
       "amplitude": 0.0
     }
   },
   "history": [
+    {
+      "id": "2026-12-26_001",
+      "title": "冬の夜の天球儀",
+      "glbUrl": "content/2026-12-26_001/model.glb",
+      "sha256": "6c114965bcd7f2c0962a65eaea72e40b0d8e5a47af4abf954a5d211f0e66ecb7",
+      "sizeBytes": 340340,
+      "scale": 1.0,
+      "rotationY": 0.0,
+      "offsetY": 0.051,
+      "offsetZ": 0.044,
+      "animation": {
+        "type": "rotate",
+        "speed": 6.0,
+        "amplitude": 0.0
+      }
+    },
     {
       "id": "2026-12-23_001",
       "title": "星型テンセグリティツリー",
@@ -80,22 +96,6 @@
         "type": "rotate",
         "speed": 8.0,
         "amplitude": 0.0
-      }
-    },
-    {
-      "id": "2026-12-19_001",
-      "title": "サンプル雪だるま",
-      "glbUrl": "content/2026-12-19_001/model.glb",
-      "sha256": "35c417e7752078ae17cde358c7bdc96a8c2bb416bca72598804e8f89780a58a7",
-      "sizeBytes": 65416,
-      "scale": 1.0,
-      "rotationY": 0,
-      "offsetY": 0,
-      "offsetZ": 0.05,
-      "animation": {
-        "type": "rotateBob",
-        "speed": 14,
-        "amplitude": 0.003
       }
     }
   ]
