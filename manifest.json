@@ -1,23 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:41:13+09:00",
+  "updatedAt": "2027-01-01T22:32:50+09:00",
   "current": {
-    "id": "2026-12-29_001",
-    "title": "新春の独楽",
-    "glbUrl": "content/2026-12-29_001/model.glb",
-    "sha256": "d7022949c91f48d1bb41a920e3cebbc702e2090219b89d11747746ada771ba6b",
-    "sizeBytes": 422524,
+    "id": "2027-01-01_001",
+    "title": "初日の出の砂時計",
+    "glbUrl": "content/2027-01-01_001/model.glb",
+    "sha256": "6c0e93ab9d23aca063a42f00a2072dbe293d4f65ddc2d8e61cee55c795c786ee",
+    "sizeBytes": 317864,
     "scale": 1.0,
     "rotationY": 0.0,
-    "offsetY": 0.055,
+    "offsetY": 0.056,
     "offsetZ": 0.044,
     "animation": {
       "type": "rotate",
-      "speed": 18.0,
+      "speed": 10.0,
       "amplitude": 0.0
     }
   },
   "history": [
+    {
+      "id": "2026-12-29_001",
+      "title": "新春の独楽",
+      "glbUrl": "content/2026-12-29_001/model.glb",
+      "sha256": "d7022949c91f48d1bb41a920e3cebbc702e2090219b89d11747746ada771ba6b",
+      "sizeBytes": 422524,
+      "scale": 1.0,
+      "rotationY": 0.0,
+      "offsetY": 0.055,
+      "offsetZ": 0.044,
+      "animation": {
+        "type": "rotate",
+        "speed": 18.0,
+        "amplitude": 0.0
+      }
+    },
     {
       "id": "2026-12-26_001",
       "title": "冬の夜の天球儀",
@@ -70,22 +86,6 @@
       "id": "2026-12-20_003",
       "title": "冬至のフーコーの振り子",
       "glbUrl": "content/2026-12-20_003/model.glb",
-      "sha256": "607543c2bc1b5f41fa2f6879270106485f70421d92278ae56c3c95ebc1962d1f",
-      "sizeBytes": 61776,
-      "scale": 1.0,
-      "rotationY": 0.0,
-      "offsetY": 0.0,
-      "offsetZ": 0.044,
-      "animation": {
-        "type": "rotate",
-        "speed": 8.0,
-        "amplitude": 0.0
-      }
-    },
-    {
-      "id": "2026-12-20_002",
-      "title": "冬至のフーコーの振り子",
-      "glbUrl": "content/2026-12-20_002/model.glb",
       "sha256": "607543c2bc1b5f41fa2f6879270106485f70421d92278ae56c3c95ebc1962d1f",
       "sizeBytes": 61776,
       "scale": 1.0,
